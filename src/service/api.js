@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-    baseURL: "http://localhost:5000"
+    baseURL: "https://chat-with-website-qaz0.onrender.com"
 });
 
 export default API;
